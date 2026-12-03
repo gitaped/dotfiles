@@ -1,7 +1,7 @@
 # vim: set ft=sshconfig:
 
 # Personal account
-Host github-gitaped
+Host github.com-gitaped
     HostName github.com
     User gitaped
     IdentityFile ~/.ssh/keys/github.com-gitaped
