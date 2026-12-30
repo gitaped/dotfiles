@@ -20,8 +20,8 @@ function asp -d 'Switches AWS profile' -a aws_profile region
   set -Ueg AWS_SECRET_ACCESS_KEY
   set -Ueg AWS_SESSION_TOKEN
 
-  set -Ux AWS_PROFILE "$aws_profile"
-  set -Ux AWS_DEFAULT_PROFILE "$aws_profile"
+  set -gx AWS_PROFILE "$aws_profile"
+  set -gx AWS_DEFAULT_PROFILE "$aws_profile"
 
   if test -n "$region"
     set -gx AWS_DEFAULT_REGION "$region"
