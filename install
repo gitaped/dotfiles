@@ -3,6 +3,7 @@
 set -e
 
 DOTFILES=~/dotfiles
+USER=$(id -un)
 
 err() {
   echo "$1"
@@ -28,6 +29,11 @@ get_dotfiles() {
 
   cd $DOTFILES
 }
+
+if [[ ! -f "/etc/sudoers.d/$USER" ]]; then
+  echo "$USER ALL=(ALL) NOPASSWD:ALL" | sudo tee "/etc/sudoers.d/$USER" >/dev/null
+  sudo chmod 0440 "/etc/sudoers.d/$USER"
+fi
 
 case "$(uname -s)" in 
   Darwin)
