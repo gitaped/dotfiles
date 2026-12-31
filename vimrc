@@ -127,6 +127,8 @@ autocmd filetype markdown setlocal spell textwidth=0
 autocmd filetype yaml setlocal tabstop=2 softtabstop=2 shiftwidth=2 expandtab
 autocmd filetype helm setlocal tabstop=2 softtabstop=2 shiftwidth=2 expandtab
 "autocmd BufRead,BufNewFile *.tpl set filetype=gohtmltmpl
+autocmd BufNewFile,BufRead *.hujson setfiletype jsonc
+autocmd Syntax jsonc syntax clear jsonTrailingCommaError
 autocmd BufLeave * silent! wall
 
 "------------

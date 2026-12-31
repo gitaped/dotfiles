@@ -119,6 +119,7 @@ autocmd filetype sh setlocal tabstop=2 shiftwidth=2 softtabstop=2
 autocmd filetype markdown setlocal spell textwidth=0
 autocmd filetype yaml setlocal tabstop=2 softtabstop=2 shiftwidth=2 expandtab
 autocmd filetype helm setlocal tabstop=2 softtabstop=2 shiftwidth=2 expandtab
+autocmd Syntax jsonc,hujson syntax clear jsonTrailingCommaError
 autocmd BufLeave * silent! wall
 
 "------------
@@ -236,6 +237,7 @@ Plug 'hashivim/vim-terraform', {'for': 'terraform'}
 Plug 'towolf/vim-helm', {'for': 'helm'}
 Plug 'tsandall/vim-rego', {'for': 'rego'}
 Plug 'Joorem/vim-haproxy' , {'for': 'cfg'}
+Plug 'fionn/nvim-hujson'
 
 Plug 'Yggdroot/indentLine'
 
