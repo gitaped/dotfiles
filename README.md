@@ -2,7 +2,7 @@
 
 Start from the Terminal
 
-Install Alacritty from https://alacritty.org/
+Alacritty was disabled by Homebrew so install Alacritty manually from https://alacritty.org/
 
 Remove the Gatekeeper quarantine flag placed on Alacritty
 
@@ -14,7 +14,7 @@ Install Xcode Command Line tools for Mac
 
 Install Homebrew
 
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 
 Install dotfiles using this curl
 
